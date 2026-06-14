@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="BIST şirketlerini finansal sağlamlık, değerleme ve güven boyutlarıyla inceleyen araştırma platformu."
+    />
+    <title>Pusula — BIST Değer Araştırması</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#" aria-label="Pusula ana sayfa">
+          <span class="brand-mark">P</span>
+          <span>
+            <strong>Pusula</strong>
+            <small>Değer araştırması</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="Ana menü">
+          <a class="nav-link active" href="#overview">
+            <span class="nav-icon">⌂</span> Genel bakış
+          </a>
+          <a class="nav-link" href="#research">
+            <span class="nav-icon">◎</span> Değer adayları
+            <span class="nav-count">20</span>
+          </a>
+          <a class="nav-link" href="#methodology">
+            <span class="nav-icon">◫</span> Metodoloji
+          </a>
+          <a class="nav-link" href="#sources">
+            <span class="nav-icon">◇</span> Veri kaynakları
+          </a>
+        </nav>
+
+        <div class="sidebar-section">
+          <p>Listelerim</p>
+          <button class="list-button"><span class="list-dot emerald"></span> İzleme listem <b>8</b></button>
+          <button class="list-button"><span class="list-dot amber"></span> Araştırılacaklar <b>5</b></button>
+        </div>
+
+        <div class="sidebar-note">
+          <span>i</span>
+          <p><strong>Araştırma aracı</strong>Buradaki bilgiler yatırım tavsiyesi değildir.</p>
+        </div>
+        <div class="profile">
+          <div class="avatar">EA</div>
+          <div><strong>Erhan Aksoy</strong><small>Standart plan</small></div>
+          <button aria-label="Profil menüsü">•••</button>
+        </div>
+      </aside>
+
+      <main>
+        <header class="topbar">
+          <button class="menu-toggle" id="menu-toggle" aria-label="Menüyü aç">☰</button>
+          <div>
+            <p class="eyebrow">14 HAZİRAN 2026 · PAZAR</p>
+            <h1>Günaydın, Erhan</h1>
+          </div>
+          <div class="topbar-actions">
+            <label class="global-search">
+              <span>⌕</span>
+              <input id="global-search" type="search" placeholder="Şirket veya kod ara" />
+              <kbd>⌘ K</kbd>
+            </label>
+            <button class="icon-button" aria-label="Bildirimler">♢<span></span></button>
+          </div>
+        </header>
+
+        <section class="content" id="overview">
+          <div class="hero-row">
+            <div>
+              <div class="section-heading">
+                <h2>Bugünün araştırma özeti</h2>
+                <span class="fresh-badge"><i></i> Veriler güncel</span>
+              </div>
+              <p class="section-copy">Finansal sağlamlık ve güven filtrelerinden geçen değer adayları.</p>
+            </div>
+            <button class="outline-button" id="method-button">Puanlama metodolojisi <span>→</span></button>
+          </div>
+
+          <div class="metrics-grid">
+            <article class="metric-card featured">
+              <div class="metric-icon">↗</div>
+              <div>
+                <p>Güvenli değer adayı</p>
+                <strong>20</strong><span class="metric-delta positive">+3 bu hafta</span>
+              </div>
+              <div class="spark-bars" aria-hidden="true">
+                <i style="height:28%"></i><i style="height:43%"></i><i style="height:36%"></i>
+                <i style="height:58%"></i><i style="height:48%"></i><i style="height:76%"></i><i style="height:92%"></i>
+              </div>
+            </article>
+            <article class="metric-card">
+              <div class="metric-icon purple">◌</div>
+              <div><p>İncelenen şirket</p><strong>412</strong><span class="metric-delta">BIST geneli</span></div>
+            </article>
+            <article class="metric-card">
+              <div class="metric-icon amber">!</div>
+              <div><p>Yeni risk sinyali</p><strong>7</strong><span class="metric-delta negative">Son 24 saat</span></div>
+            </article>
+            <article class="metric-card">
+              <div class="metric-icon blue">✓</div>
+              <div><p>Ortalama veri güveni</p><strong>%91</strong><span class="metric-delta positive">Yüksek seviye</span></div>
+            </article>
+          </div>
+
+          <section class="research-panel" id="research">
+            <div class="panel-header">
+              <div>
+                <p class="eyebrow green">GÜVEN DÜZELTİLMİŞ DEĞER</p>
+                <h2>Bugünün öne çıkan 20 şirketi</h2>
+                <p>Ucuzluk tek başına yeterli değil. Liste finansal sağlık ve güven filtreleriyle oluşturuldu.</p>
+              </div>
+              <div class="updated"><span>Son güncelleme</span><strong>09:42</strong></div>
+            </div>
+
+            <div class="filters">
+              <label class="table-search"><span>⌕</span><input id="stock-search" type="search" placeholder="Listede ara..." /></label>
+              <div class="filter-group" id="category-filters">
+                <button class="filter active" data-filter="all">Tümü</button>
+                <button class="filter" data-filter="Güvenli değer">Güvenli değer</button>
+                <button class="filter" data-filter="Gelişen değer">Gelişen değer</button>
+                <button class="filter" data-filter="Araştırılmalı">Araştırılmalı</button>
+              </div>
+              <label class="select-wrap">
+                <select id="sector-filter" aria-label="Sektör filtresi">
+                  <option value="all">Tüm sektörler</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>#</th><th>Şirket</th><th>Genel skor</th><th>Değerleme</th>
+                    <th>Finansal sağlık</th><th>Güven</th><th>Risk</th><th>Günlük</th><th></th>
+                  </tr>
+                </thead>
+                <tbody id="stock-table"></tbody>
+              </table>
+            </div>
+            <div class="empty-state" id="empty-state" hidden>
+              <strong>Sonuç bulunamadı</strong><p>Arama veya filtre seçimini değiştirmeyi deneyin.</p>
+            </div>
+            <div class="panel-footer">
+              <p><span>i</span> Skorlar sektör içi karşılaştırma ve doğrulanmış finansal verilere dayanır.</p>
+              <button id="show-all">Tüm 20 şirketi göster <span>↓</span></button>
+            </div>
+          </section>
+
+          <div class="bottom-grid">
+            <section class="insight-card">
+              <div class="card-title"><span class="ai-icon">✦</span><div><p class="eyebrow green">PUSULA ANALİZ</p><h3>Bugünün ortak sinyali</h3></div></div>
+              <blockquote>“Nakit üretimi güçlü, borçluluğu düşük sanayi şirketlerinde değerleme iskontosu belirginleşiyor.”</blockquote>
+              <div class="insight-points">
+                <span><i>↗</i><strong>14/20</strong> Pozitif serbest nakit akışı</span>
+                <span><i>⌁</i><strong>11/20</strong> Sektör medyanından %30+ ucuz</span>
+                <span><i>✓</i><strong>17/20</strong> Yüksek veri güveni</span>
+              </div>
+              <small>Bu değerlendirme doğrulanmış verilerden otomatik üretilmiştir.</small>
+            </section>
+            <section class="risk-card">
+              <div class="card-title"><span class="risk-icon">!</span><div><p class="eyebrow red">DİKKAT GEREKTİREN</p><h3>7 yeni risk sinyali</h3></div><button>Detaylar →</button></div>
+              <div class="risk-list">
+                <div><span class="risk-symbol">K</span><p><strong>Karel Elektronik</strong><small>Faaliyet nakit akışı 3 dönemdir negatif</small></p><b>Yüksek</b></div>
+                <div><span class="risk-symbol">O</span><p><strong>Oylum Sınai</strong><small>Olağandışı hacim artışı tespit edildi</small></p><b class="medium">Orta</b></div>
+                <div><span class="risk-symbol">D</span><p><strong>Diriteks</strong><small>Finansal rapor gecikmesi</small></p><b>Yüksek</b></div>
+              </div>
+            </section>
+          </div>
+
+          <section class="methodology" id="methodology">
+            <p class="eyebrow green">ŞEFFAF MODEL</p>
+            <h2>Puan nasıl hesaplanıyor?</h2>
+            <p>Her şirket sektöründeki benzerleriyle karşılaştırılır. Kritik riskler, toplam skordan ayrıca düşülür.</p>
+            <div class="method-grid" id="method-grid"></div>
+          </section>
+
+          <footer id="sources">
+            <div><strong>Pusula</strong><span>Karar değil, daha iyi araştırma.</span></div>
+            <p>Prototip verileri temsilidir · Yatırım tavsiyesi değildir · v0.1</p>
+          </footer>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="stock-dialog">
+      <button class="dialog-close" id="dialog-close" aria-label="Kapat">×</button>
+      <div id="dialog-content"></div>
+    </dialog>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
